@@ -1,0 +1,29 @@
+# Konfigurasi alat (pytest, ruff). Backend dijalankan dari source (PYTHONPATH),
+# bukan dipasang sebagai paket, sehingga tidak ada [build-system].
+[project]
+name = "rph-media-factory-backend"
+version = "0.1.0"
+description = "RPH AI Media Factory - backend (Phase 01)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["../tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = [
+  "device: butuh HP Android nyata (jalankan manual)",
+  "bench: benchmark render (jalankan manual)",
+  "live: memanggil API berbayar (jalankan manual)",
+  "e2e: pipeline penuh",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]

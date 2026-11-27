@@ -1,0 +1,5 @@
+# Dependensi runtime P1. Rentang versi dipakai karena belum ada lockfile;
+# kunci versi (pip-compile / uv lock) dijadwalkan bersama P2.
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+celery[redis]>=5.4,<6.0

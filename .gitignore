@@ -1,0 +1,43 @@
+# --- Rahasia & kredensial (jangan pernah di-commit) --------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+deploy/backup/rclone.conf
+deploy/backup/*.conf
+!deploy/backup/*.conf.example
+
+# --- Data runtime (blueprint bagian 10: storage/ tidak di Git) ---------------
+storage/
+*.dump
+*.sql.gz
+backups/
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# --- Log, editor, OS ---------------------------------------------------------
+*.log
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
